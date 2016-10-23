@@ -3,7 +3,11 @@
 
 Forecast is run based on the KML received as input from Forecast Detector and stores the forecast in KML file Forecast is invoked by Forecast Detector microservice. 
 
-**Forecast Detector API:** http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:64000/forecast/json
+**Forecast Detector API:** 
+
+Production Server URL : http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:64000/forecast/json
+
+Test Server URL : http://ec2-35-160-137-157.us-west-2.compute.amazonaws.com:64000/forecast/json
 
 **HTTP Method:** POST
 
