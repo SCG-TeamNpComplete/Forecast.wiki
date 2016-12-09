@@ -79,3 +79,6 @@ For milestone 2, Forecast is running inside Docker container.
 
 ![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/Selection_047.png?raw=true)
 ![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/Selection_046.png?raw=true)
+
+![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/Selection_049.png?raw=true)
+![TestResult](https://github.com/SoumyaAchar/Integration/blob/master/Selection_048.png?raw=true)
